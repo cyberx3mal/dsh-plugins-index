@@ -136,6 +136,15 @@
       },
       "versions": [
         {
+          "version": "1.2.2",
+          "publishTimestamp": 1795020283,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/cyberx3mal/DSH-Docker",
+            "commit": "1d394c024fcf7aa3612b8f34e820f85f1316d229"
+          }
+        },
+        {
           "version": "1.2.0",
           "publishTimestamp": 1794590462,
           "source": {
