@@ -292,6 +292,15 @@
       },
       "versions": [
         {
+          "version": "1.2.7",
+          "publishTimestamp": 1795057578,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/cyberx3mal/DSH-Music",
+            "commit": "ad8ccd7b216e0c5f8bc607991ff5c7d24ac15a37"
+          }
+        },
+        {
           "version": "1.2.6",
           "publishTimestamp": 1794593519,
           "source": {
