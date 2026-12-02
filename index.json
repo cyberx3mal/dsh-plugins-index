@@ -240,6 +240,15 @@
       },
       "versions": [
         {
+          "version": "1.46.0",
+          "publishTimestamp": 1796183037,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/cyberx3mal/DSH-Projects",
+            "commit": "ecadc4f6f2a00de19be2e253c9bc679cd6f099cb"
+          }
+        },
+        {
           "version": "1.8.0",
           "publishTimestamp": 1794522433,
           "source": {

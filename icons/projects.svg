@@ -1,7 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Projects board">
-  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0f1a24"/>
-  <rect x="13" y="14" width="15" height="15" rx="4" fill="#3f8fd2"/>
-  <rect x="36" y="14" width="15" height="15" rx="4" fill="#2b6f9e"/>
-  <rect x="13" y="37" width="15" height="13" rx="4" fill="#2b6f9e"/>
-  <path d="M37 43.5l4.4 4.6L51 38.6" fill="none" stroke="#59d0a5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#1F6FEB"/>
+  <path d="M14 24.5c0-2.2 1.8-4 4-4h8l3.6 4H46c2.2 0 4 1.8 4 4v15c0 2.2-1.8 4-4 4H18c-2.2 0-4-1.8-4-4z" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M22 34h20M22 40h14" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
 </svg>
