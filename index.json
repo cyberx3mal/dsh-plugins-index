@@ -93,6 +93,15 @@
       },
       "versions": [
         {
+          "version": "1.1.1",
+          "publishTimestamp": 1797332607,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/cyberx3mal/DSH-Sounds",
+            "commit": "f5b0615697d3e51f1d87a93e4044b94e34814306"
+          }
+        },
+        {
           "version": "1.1.0",
           "publishTimestamp": 1794510705,
           "source": {
@@ -300,6 +309,15 @@
         }
       },
       "versions": [
+        {
+          "version": "1.2.8",
+          "publishTimestamp": 1797332607,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/cyberx3mal/DSH-Music",
+            "commit": "fdfa6ce61b319e3400a174bb6b71b4cb2deee312"
+          }
+        },
         {
           "version": "1.2.7",
           "publishTimestamp": 1795057578,
